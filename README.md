@@ -2,9 +2,27 @@
 
 ### Building Disaster Awareness, Preparedness & Response Skills Through Digital Education
 
-\<p align="center">   \*\*A Role-Based Disaster Education Platform for Schools and Colleges\*\* \</p>
+**A Role-Based Disaster Education Platform for Schools and Colleges**
 
-\<p align="center">   🌐 \*\*[Live Application]\([https://disaster-preparedness-and-response-g7vu.onrender.com)\*\*](https://disaster-preparedness-and-response-g7vu.onrender.com\)**)     💻 \*\*[GitHub Repository]\([https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College)\*\*](https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College\)**) \</p>
+<p align="center">
+
+[![LIVE DEMO](https://img.shields.io/badge/🌐_LIVE_DEMO-EXPLORE_DPREs-0D9488?style=for-the-badge)](https://disaster-preparedness-and-response-g7vu.onrender.com)
+
+[![GitHub Repository](https://img.shields.io/badge/GITHUB-SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College)
+
+</p>
+
+---
+
+## 🚀 Explore DPRES
+
+Experience a centralized disaster education platform designed to empower students, teachers, and administrators.
+
+| 🌐 Live Application | 💻 Source Code |
+|---|---|
+| [**Visit DPRES Website ↗**](https://disaster-preparedness-and-response-g7vu.onrender.com) | [**Explore GitHub Repository ↗**](https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College) |
+
+**Preparedness Today, Safety Tomorrow.**
 
 ---
 
@@ -28,7 +46,6 @@ DPRES aims to make disaster education more accessible, interactive, and practica
 ## ✨ Key Features
 
 ### 👨‍🎓 Student Portal
-
 - Personalized student dashboard.
 - Disaster education library with safety guidelines.
 - Before, during, and after disaster instructions.
@@ -42,7 +59,6 @@ DPRES aims to make disaster education more accessible, interactive, and practica
 - English and Tamil language support.
 
 ### 👩‍🏫 Teacher Portal
-
 - Teacher dashboard with performance statistics.
 - Create, edit, and manage quizzes.
 - Configure quiz duration, difficulty, and passing percentage.
@@ -52,7 +68,6 @@ DPRES aims to make disaster education more accessible, interactive, and practica
 - Record drill observations and participation details.
 
 ### 🛡️ Administrator Portal
-
 - Centralized administrative dashboard.
 - Student, teacher, and administrator management.
 - Institution management and activation controls.
@@ -64,31 +79,31 @@ DPRES aims to make disaster education more accessible, interactive, and practica
 
 ## 🧩 Major Modules
 
-| Module                 | Description                                     |
-| ---------------------- | ----------------------------------------------- |
-| Disaster Library       | Educational resources and safety guidelines     |
-| First-Aid Education    | Basic first-aid awareness and guidance          |
-| Quiz & Assessments     | Scenario-based assessments and evaluation       |
-| Mock Drills            | Scheduling and recording preparedness drills    |
-| Emergency Contacts     | Important emergency helpline information        |
-| Preparedness Checklist | Track disaster preparedness activities          |
-| AI Learning Assistant  | Disaster-related educational question answering |
-| Analytics & Reports    | Performance monitoring and report generation    |
+| Module | Description |
+|---|---|
+| Disaster Library | Educational resources and safety guidelines |
+| First-Aid Education | Basic first-aid awareness and guidance |
+| Quiz & Assessments | Scenario-based assessments and evaluation |
+| Mock Drills | Scheduling and recording preparedness drills |
+| Emergency Contacts | Important emergency helpline information |
+| Preparedness Checklist | Track disaster preparedness activities |
+| AI Learning Assistant | Disaster-related educational question answering |
+| Analytics & Reports | Performance monitoring and report generation |
 
 ## 🛠️ Technology Stack
 
-| Category           | Technologies                   |
-| ------------------ | ------------------------------ |
-| Frontend           | HTML5, CSS3, JavaScript        |
-| UI Framework       | Bootstrap 5.3, Bootstrap Icons |
-| Data Visualization | Chart.js                       |
-| Backend            | Java, Spring Boot 3.4.3        |
-| Security           | Spring Security, JWT, BCrypt   |
-| ORM                | Spring Data JPA, Hibernate     |
-| Database           | H2, MySQL 8 support            |
-| Build Tool         | Maven                          |
-| Version Control    | Git, GitHub                    |
-| Deployment         | Render                         |
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| UI Framework | Bootstrap 5.3, Bootstrap Icons |
+| Data Visualization | Chart.js |
+| Backend | Java, Spring Boot 3.4.3 |
+| Security | Spring Security, JWT, BCrypt |
+| ORM | Spring Data JPA, Hibernate |
+| Database | H2, MySQL 8 support |
+| Build Tool | Maven |
+| Version Control | Git, GitHub |
+| Deployment | Render |
 
 ## 🏗️ System Architecture
 
@@ -104,7 +119,6 @@ DPRES follows a layered architecture:
 
 ```text
 DPRES/
-│
 ├── backend/
 │   ├── src/
 │   │   ├── main/
@@ -115,29 +129,23 @@ DPRES/
 │   │   │   │   ├── service/
 │   │   │   │   ├── config/
 │   │   │   │   └── security/
-│   │   │   │
 │   │   │   └── resources/
-│   │   │       ├── static/
-│   │   │       │   ├── css/
-│   │   │       │   ├── js/
-│   │   │       │   ├── index.html
-│   │   │       │   ├── login.html
-│   │   │       │   ├── register.html
-│   │   │       │   └── dashboard.html
-│   │   │       ├── application.properties
-│   │   │       └── application-prod.properties
+│   │   │       └── static/
+│   │   │           ├── css/
+│   │   │           ├── js/
+│   │   │           ├── index.html
+│   │   │           ├── login.html
+│   │   │           ├── register.html
+│   │   │           └── dashboard.html
 │   │   └── test/
 │   ├── pom.xml
 │   └── mvnw
-│
 ├── database/
 │   └── schema.sql
-│
 ├── docs/
 │   ├── ARCHITECTURE.md
 │   ├── ER_DIAGRAM.md
 │   └── QA_REPORT.md
-│
 ├── Dockerfile
 ├── Procfile
 └── README.md
@@ -146,11 +154,10 @@ DPRES/
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
-
 - Java Development Kit (JDK 21 or compatible project version)
 - Maven
 - Git
-- An IDE such as IntelliJ IDEA, Eclipse, or Antigravity
+- IntelliJ IDEA, Eclipse, or Antigravity IDE
 
 ### 1. Clone the Repository
 
@@ -173,24 +180,20 @@ cd backend
 ### 4. Run the Application
 
 **Windows:**
-
 ```bash
 mvnw.cmd spring-boot:run
 ```
 
 **Linux/macOS:**
-
 ```bash
 ./mvnw spring-boot:run
 ```
 
 ### 5. Access the Application
 
-Open your browser:
-
-`http://localhost:8080`
-
-*Note: The default local configuration uses H2. Production database configuration depends on the deployment environment.*
+```text
+http://localhost:8080
+```
 
 ## 🧪 Testing and Quality Assurance
 
@@ -210,48 +213,38 @@ The deployed Student, Teacher, and Administrator portals were also functionally 
 
 ## 🚀 Live Deployment
 
-\<details>
-&#x20; \<summary>\<strong>Access the live DPRES application\</strong>\</summary>
+<badge color="success">Successfully deployed</badge>
 
-**Live Website:**
-[https://disaster-preparedness-and-response-g7vu.onrender.com](https://disaster-preparedness-and-response-g7vu.onrender.com)
+**Platform:** Render
 
-**GitHub Repository:**
-[https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College](https://github.com/Hariezwar/Disaster-Preparedness-and-Response-Education-System-for-Schools-and-College)
+**Live URL:** https://disaster-preparedness-and-response-g7vu.onrender.com
 
-The application is deployed using Render.
-
-\</details>
+[![OPEN LIVE APPLICATION](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://disaster-preparedness-and-response-g7vu.onrender.com)
 
 ## 📸 Application Screenshots
 
-### 1. Landing Page
+Add actual screenshots to the `screenshots/` folder.
 
+### Landing Page
+![DPRES Landing Page](screenshots/landing-page.png)
 
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
 
-### 2. Student Dashboard
+### Disaster Education Library
+![Disaster Library](screenshots/disaster-library.png)
 
+### Quiz and Assessments
+![Quiz Module](screenshots/quiz-module.png)
 
+### Teacher Dashboard
+![Teacher Dashboard](screenshots/teacher-dashboard.png)
 
-### 3. Disaster Education Library
+### Administrator Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
-
-
-### 4. Quiz and Assessments
-
-
-
-### 5. Teacher Dashboard
-
-
-
-### 6. Administrator Dashboard
-
-
-
-### 7. Reports and Analytics
-
-
+### Reports and Analytics
+![Reports and Analytics](screenshots/reports-analytics.png)
 
 ## 🔐 Security and Access Control
 
@@ -271,21 +264,17 @@ The application is deployed using Render.
 
 ## 🎓 Academic Project
 
-| Details              | Information                                                                  |
-| -------------------- | ---------------------------------------------------------------------------- |
-| Project Title        | Disaster Preparedness and Response Education System for Schools and Colleges |
-| Project Abbreviation | DPRES                                                                        |
-| Project Type         | Full Stack Web Application                                                   |
-| Domain               | Disaster Management and Educational Technology                               |
-| Developed By         | Hariezwar U                                                                  |
-| GitHub               | [Hariezwar](https://github.com/Hariezwar)                                    |
+| Details | Information |
+|---|---|
+| Project Title | Disaster Preparedness and Response Education System for Schools and Colleges |
+| Project Abbreviation | DPRES |
+| Project Type | Full Stack Web Application |
+| Domain | Disaster Management and Educational Technology |
+| Developed By | Hariezwar U |
+| GitHub | [Hariezwar](https://github.com/Hariezwar) |
 
 ---
-
-\<p align="center">
 
 ### 🌍 Preparedness Today, Safety Tomorrow.
 
 *Empowering educational institutions through disaster awareness and digital learning.*
-
-\</p>
