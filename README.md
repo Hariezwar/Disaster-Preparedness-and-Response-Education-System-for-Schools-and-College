@@ -237,6 +237,10 @@ The deployed Student, Teacher, and Administrator portals were also functionally 
 - Expanded disaster preparedness learning resources.
 - Enhanced institutional analytics and reporting.
 
+## 🎥 Prototype Video 
+
+
+
 ## 🎓 Academic Project
 
 | Details | Information |
