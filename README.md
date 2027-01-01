@@ -221,31 +221,6 @@ The deployed Student, Teacher, and Administrator portals were also functionally 
 
 [![OPEN LIVE APPLICATION](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://disaster-preparedness-and-response-g7vu.onrender.com)
 
-## 📸 Application Screenshots
-
-Add actual screenshots to the `screenshots/` folder.
-
-### Landing Page
-![DPRES Landing Page](screenshots/landing-page.png)
-
-### Student Dashboard
-![Student Dashboard](screenshots/student-dashboard.png)
-
-### Disaster Education Library
-![Disaster Library](screenshots/disaster-library.png)
-
-### Quiz and Assessments
-![Quiz Module](screenshots/quiz-module.png)
-
-### Teacher Dashboard
-![Teacher Dashboard](screenshots/teacher-dashboard.png)
-
-### Administrator Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
-
-### Reports and Analytics
-![Reports and Analytics](screenshots/reports-analytics.png)
-
 ## 🔐 Security and Access Control
 
 - JWT-based authentication.
